@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Sachin-code-26/LeetCode/tree/master/0079-word-search) |
 | [0120-triangle](https://github.com/Sachin-code-26/LeetCode/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/Sachin-code-26/LeetCode/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/Sachin-code-26/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Sachin-code-26/LeetCode/tree/master/0169-majority-element) |
 | [0174-dungeon-game](https://github.com/Sachin-code-26/LeetCode/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/Sachin-code-26/LeetCode/tree/master/0198-house-robber) |
@@ -340,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Sachin-code-26/LeetCode/tree/master/0120-triangle) |
 | [0131-palindrome-partitioning](https://github.com/Sachin-code-26/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Sachin-code-26/LeetCode/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/Sachin-code-26/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/Sachin-code-26/LeetCode/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/Sachin-code-26/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Sachin-code-26/LeetCode/tree/master/0213-house-robber-ii) |
